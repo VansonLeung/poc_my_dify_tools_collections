@@ -1,0 +1,56 @@
+identity:
+  name: hello_world_echo
+  author: van
+  label:
+    en_US: Hello World Echo
+    zh_Hans: Hello World Echo
+    pt_BR: Hello World Echo
+description:
+  human:
+    en_US: Echo any combination of text, JSON, and files to test downstream handling.
+    zh_Hans: Echo any combination of text, JSON, and files to test downstream handling.
+    pt_BR: Echo any combination of text, JSON, and files to test downstream handling.
+  llm: Echo any combination of text, JSON, and files to test downstream handling.
+parameters:
+  - name: text
+    type: string
+    required: false
+    label:
+      en_US: Text
+      zh_Hans: Text
+      pt_BR: Text
+    human_description:
+      en_US: Optional free-form text to echo.
+      zh_Hans: Optional free-form text to echo.
+      pt_BR: Optional free-form text to echo.
+    llm_description: Free-form text to echo back verbatim.
+    form: llm
+  - name: json
+    type: object
+    required: false
+    label:
+      en_US: JSON payload
+      zh_Hans: JSON payload
+      pt_BR: JSON payload
+    human_description:
+      en_US: Structured data that will be mirrored in the response.
+      zh_Hans: Structured data that will be mirrored in the response.
+      pt_BR: Structured data that will be mirrored in the response.
+    llm_description: JSON payload that will be echoed exactly in the tool response.
+    form: llm
+  - name: files
+    type: files
+    required: false
+    label:
+      en_US: Files
+      zh_Hans: Files
+      pt_BR: Files
+    human_description:
+      en_US: Optional files to round-trip back as base64 data.
+      zh_Hans: Optional files to round-trip back as base64 data.
+      pt_BR: Optional files to round-trip back as base64 data.
+    llm_description: Files to echo back as base64 encoded attachments.
+    form: llm
+extra:
+  python:
+    source: tools/hello_world.py

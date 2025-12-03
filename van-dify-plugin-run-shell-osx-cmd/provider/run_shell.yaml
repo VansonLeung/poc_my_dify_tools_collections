@@ -1,0 +1,17 @@
+identity:
+  author: van
+  name: run_shell_osx_cmd
+  label:
+    en_US: Run Shell (macOS)
+    zh_Hans: Run Shell (macOS)
+    pt_BR: Run Shell (macOS)
+  description:
+    en_US: Execute macOS shell commands and stream the output.
+    zh_Hans: Execute macOS shell commands and stream the output.
+    pt_BR: Execute macOS shell commands and stream the output.
+  icon: run_shell.png
+tools:
+  - tools/run_shell.yaml
+extra:
+  python:
+    source: provider/run_shell.py

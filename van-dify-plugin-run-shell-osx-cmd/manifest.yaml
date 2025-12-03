@@ -1,0 +1,31 @@
+version: 0.0.1
+type: plugin
+author: van
+name: run_shell_osx_cmd
+icon: run_shell.png
+label:
+  en_US: Run Shell (macOS)
+  zh_Hans: Run Shell (macOS)
+  pt_BR: Run Shell (macOS)
+description:
+  en_US: Execute shell commands on macOS hosts and stream the output as text messages.
+  zh_Hans: Execute shell commands on macOS hosts and stream the output as text messages.
+  pt_BR: Execute shell commands on macOS hosts and stream the output as text messages.
+resource:
+  memory: 268435456
+  permission: {}
+plugins:
+  tools:
+    - provider/run_shell.yaml
+meta:
+  version: 0.0.1
+  arch:
+    - amd64
+    - arm64
+  runner:
+    language: python
+    version: "3.12"
+    entrypoint: main
+created_at: 2025-12-03T00:00:00Z
+privacy: PRIVACY.md
+verified: false

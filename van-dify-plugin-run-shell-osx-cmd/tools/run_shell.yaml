@@ -1,0 +1,43 @@
+identity:
+  name: run_shell_osx_cmd
+  author: van
+  label:
+    en_US: Run Shell (macOS)
+    zh_Hans: Run Shell (macOS)
+    pt_BR: Run Shell (macOS)
+description:
+  human:
+    en_US: Execute `/bin/zsh` commands on macOS and stream stdout and stderr lines as text messages.
+    zh_Hans: Execute `/bin/zsh` commands on macOS and stream stdout and stderr lines as text messages.
+    pt_BR: Execute `/bin/zsh` commands on macOS and stream stdout and stderr lines as text messages.
+  llm: Execute `/bin/zsh` commands on macOS and stream stdout and stderr lines as text messages.
+parameters:
+  - name: command
+    type: string
+    required: true
+    label:
+      en_US: Shell command
+      zh_Hans: Shell command
+      pt_BR: Shell command
+    human_description:
+      en_US: Provide the exact string to run via `/bin/zsh -c`.
+      zh_Hans: Provide the exact string to run via `/bin/zsh -c`.
+      pt_BR: Provide the exact string to run via `/bin/zsh -c`.
+    llm_description: Shell command string to execute. Use cautiously because it runs directly on the macOS host.
+    form: llm
+  - name: stream
+    type: boolean
+    required: false
+    label:
+      en_US: Stream output variables
+      zh_Hans: Stream output variables
+      pt_BR: Stream output variables
+    human_description:
+      en_US: When true, stdout and stderr are emitted via stream variable messages as well as text.
+      zh_Hans: When true, stdout and stderr are emitted via stream variable messages as well as text.
+      pt_BR: When true, stdout and stderr are emitted via stream variable messages as well as text.
+    llm_description: Set to true to receive incremental stdout/stderr via create_stream_variable_message in addition to text output.
+    form: llm
+extra:
+  python:
+    source: tools/run_shell.py

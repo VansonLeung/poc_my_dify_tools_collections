@@ -1,0 +1,31 @@
+version: 0.0.1
+type: plugin
+author: van
+name: hello_world_echo
+icon: hello_world.png
+label:
+  en_US: Hello World Echo
+  zh_Hans: Hello World Echo
+  pt_BR: Hello World Echo
+description:
+  en_US: Echo text, JSON, and files back to Dify workflows for debugging and demos.
+  zh_Hans: Echo text, JSON, and files back to Dify workflows for debugging and demos.
+  pt_BR: Echo text, JSON, and files back to Dify workflows for debugging and demos.
+resource:
+  memory: 134217728
+  permission: {}
+plugins:
+  tools:
+    - provider/hello_world.yaml
+meta:
+  version: 0.0.1
+  arch:
+    - amd64
+    - arm64
+  runner:
+    language: python
+    version: "3.12"
+    entrypoint: main
+created_at: 2025-12-03T00:00:00Z
+privacy: PRIVACY.md
+verified: false

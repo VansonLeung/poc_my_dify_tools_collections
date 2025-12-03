@@ -1,0 +1,17 @@
+identity:
+  author: van
+  name: hello_world_echo
+  label:
+    en_US: Hello World Echo
+    zh_Hans: Hello World Echo
+    pt_BR: Hello World Echo
+  description:
+    en_US: Echo payloads in every supported return format.
+    zh_Hans: Echo payloads in every supported return format.
+    pt_BR: Echo payloads in every supported return format.
+  icon: hello_world.png
+tools:
+  - tools/hello_world.yaml
+extra:
+  python:
+    source: provider/hello_world.py
